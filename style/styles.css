@@ -61,7 +61,8 @@
     border-radius: 50px;
     font-size: 14px;
     margin-bottom: 30px;
-    color: #000;
+    color: #469165;
+    
 }
 
 h1 {
@@ -215,6 +216,12 @@ h1 {
 }
 
 
+.solution-tag{
+    color: #469165;
+    font-size: 13px;
+    
+}
+
 .app-info {
     text-align: left;
 }
@@ -240,4 +247,111 @@ h1 {
 .feature-list li img {
     width: 22px; 
     height: 22px;
+}
+
+
+.ready-section {
+    background-color: #ffffff; 
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.ready-container {
+    background-color: #F7F6F2; 
+    max-width: 900px;
+    width: 100%;
+    padding: 80px 40px; 
+    border-radius: 24px; 
+    text-align: center;
+}
+
+.ready-container h2 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #0c1c28;
+    margin-bottom: 20px;
+}
+
+.ready-container p {
+    font-size: 18px;
+    color: #4a5568;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    max-width: 600px; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.btn-primary {
+    background-color: #30b868;
+    color: white;
+    padding: 16px 32px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sub-text {
+    display: block;
+    font-size: 14px;
+    color: #718096;
+    margin-top: 20px;
+}
+
+
+.footer {
+    background-color: #001524; 
+    color: white;
+    padding: 80px 0 30px;
+}
+
+.footer-content {
+    max-width: 1160px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 0 40px 60px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-logo img {
+    height: 45px;
+}
+
+.social-links {
+    text-align: right; 
+}
+
+.social-links p {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.icons {
+    display: flex;
+    gap: 20px;
+    justify-content: flex-end;
+}
+
+.icons img {
+    width: 24px;
+    height: 24px;
+    opacity: 0.8;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 25px;
+    font-size: 16px;
+    color: #777; 
 }
